@@ -1,5 +1,5 @@
 {
-  "updated": "28/11/2026, 21:47:58",
+  "updated": "28/11/2026, 21:48:58",
   "rides": [
     {
       "name": "Angkor",
@@ -1340,12 +1340,12 @@
     {
       "name": "Thrill Towers",
       "logo": "https://raw.githubusercontent.com/portaventuratips-gif/horarios/main/logos/thrill-towers.jpg",
-      "queue": null,
+      "queue": 0,
       "park": "Ferrari Land",
       "area": "Ferrari Land",
       "latitude": 41.08503537784921,
       "longitude": 1.15052309678007,
-      "closed": true,
+      "closed": false,
       "pending": false,
       "schedule": [
         {
@@ -1353,7 +1353,7 @@
           "close": "22:00"
         }
       ],
-      "status": "M",
+      "status": "ok",
       "express": true,
       "order": 13
     },
