@@ -1,5 +1,5 @@
 {
-    "actualizado": "2026-11-29T10:04:06+00:00",
+    "actualizado": "2026-11-29T10:09:51+00:00",
     "atracciones": {
         "Champions Race": [
             {
@@ -2803,7 +2803,23 @@
                 "schedules": null
             }
         ],
-        "Junior Red Force": [],
+        "Junior Red Force": [
+            {
+                "date": "2026-11-29",
+                "open": true,
+                "schedules": [
+                    {
+                        "openingHour": "16:30",
+                        "closingHour": "22:00"
+                    }
+                ]
+            },
+            {
+                "date": "2026-11-30",
+                "open": false,
+                "schedules": null
+            }
+        ],
         "Kids' Tower": [],
         "Maranello Grand Race": [],
         "Pit Stop Record": [],
