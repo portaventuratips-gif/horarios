@@ -1,5 +1,5 @@
 {
-  "updated": "29/11/2026, 04:20:52",
+  "updated": "29/11/2026, 04:25:53",
   "shows": [
     {
       "name": "Christmas Lights",
@@ -117,7 +117,12 @@
       "area": "Mediterrània",
       "latitude": 41.08540069395268,
       "longitude": 1.1552632298271501,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "17:45",
+          "close": null
+        }
+      ],
       "building": "Mediterrània",
       "order": 1,
       "park": "PortAventura Park",
@@ -660,7 +665,20 @@
       "area": "México",
       "latitude": 41.09074127970332,
       "longitude": 1.1591375303075886,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "13:00",
+          "close": null
+        },
+        {
+          "open": "14:00",
+          "close": null
+        },
+        {
+          "open": "15:00",
+          "close": null
+        }
+      ],
       "building": "La Cantina",
       "order": 3,
       "park": "PortAventura Park",
