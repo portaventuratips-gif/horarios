@@ -1,5 +1,5 @@
 {
-  "updated": "29/11/2026, 04:19:58",
+  "updated": "29/11/2026, 04:20:58",
   "rides": [
     {
       "name": "Angkor",
@@ -389,7 +389,12 @@
       "longitude": 1.159372909090326,
       "closed": true,
       "pending": true,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "11:00",
+          "close": "18:00"
+        }
+      ],
       "status": "T",
       "express": false,
       "order": 5
@@ -404,7 +409,12 @@
       "longitude": 1.1588154863342925,
       "closed": true,
       "pending": true,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "11:30",
+          "close": "18:00"
+        }
+      ],
       "status": "T",
       "express": false,
       "order": 4
@@ -524,7 +534,12 @@
       "longitude": 1.151452,
       "closed": true,
       "pending": true,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "16:30",
+          "close": "22:00"
+        }
+      ],
       "status": "T",
       "express": false,
       "order": 3
@@ -919,7 +934,12 @@
       "longitude": 1.1574472859501839,
       "closed": true,
       "pending": true,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "11:00",
+          "close": "17:00"
+        }
+      ],
       "status": "T",
       "express": false,
       "order": 7
@@ -1039,7 +1059,12 @@
       "longitude": 1.152533,
       "closed": false,
       "pending": false,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "16:30",
+          "close": "22:00"
+        }
+      ],
       "status": "ok",
       "express": false,
       "order": 8
@@ -1054,7 +1079,12 @@
       "longitude": 1.15238,
       "closed": true,
       "pending": true,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "16:30",
+          "close": "22:00"
+        }
+      ],
       "status": "T",
       "express": true,
       "order": 9
@@ -1159,7 +1189,12 @@
       "longitude": 1.161896,
       "closed": true,
       "pending": true,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "10:30",
+          "close": "18:00"
+        }
+      ],
       "status": "T",
       "express": true,
       "order": 0
@@ -1243,7 +1278,12 @@
       "longitude": 1.1589901182410678,
       "closed": true,
       "pending": true,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "11:00",
+          "close": "18:00"
+        }
+      ],
       "status": "T",
       "express": false,
       "order": 1
@@ -1258,7 +1298,12 @@
       "longitude": 1.1588939204729565,
       "closed": true,
       "pending": true,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "11:30",
+          "close": "18:00"
+        }
+      ],
       "status": "T",
       "express": false,
       "order": 3
@@ -1273,7 +1318,12 @@
       "longitude": 1.159379,
       "closed": true,
       "pending": true,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "12:00",
+          "close": "17:30"
+        }
+      ],
       "status": "T",
       "express": true,
       "order": 2
@@ -1397,7 +1447,12 @@
       "longitude": 1.1573663558197067,
       "closed": true,
       "pending": true,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "11:30",
+          "close": "18:00"
+        }
+      ],
       "status": "T",
       "express": false,
       "order": 7
