@@ -1,5 +1,5 @@
 {
-  "updated": "29/11/2026, 11:50:19",
+  "updated": "29/11/2026, 11:55:18",
   "shops": [
     {
       "name": "Cal Caramel",
@@ -140,7 +140,7 @@
       "schedule": [
         {
           "open": "12:00",
-          "close": "15:30"
+          "close": "18:00"
         }
       ],
       "park": "PortAventura Park",
@@ -320,9 +320,14 @@
       "area": "Mediterrània",
       "latitude": 41.084797,
       "longitude": 1.155841,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "10:30",
+          "close": "18:00"
+        }
+      ],
       "park": "PortAventura Park",
-      "closed": true
+      "closed": false
     },
     {
       "name": "Photoride La Granja de Elmo",
@@ -333,7 +338,7 @@
       "schedule": [
         {
           "open": "11:00",
-          "close": "14:30"
+          "close": "18:00"
         }
       ],
       "park": "PortAventura Park",
