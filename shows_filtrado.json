@@ -1,5 +1,5 @@
 {
-  "updated": "01/12/2026, 07:15:53",
+  "updated": "01/12/2026, 07:20:52",
   "shows": [
     {
       "name": "Christmas Lights",
@@ -722,7 +722,12 @@
       "area": "Far West",
       "latitude": 41.089794,
       "longitude": 1.156326,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "14:00",
+          "close": "15:40"
+        }
+      ],
       "building": "Penitence School",
       "order": 0,
       "park": "PortAventura Park",
@@ -775,7 +780,12 @@
       "area": "SésamoAventura",
       "latitude": 41.086411,
       "longitude": 1.159614,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "11:15",
+          "close": "12:55"
+        }
+      ],
       "building": "ChikiTienda",
       "order": 2,
       "park": "PortAventura Park",
@@ -828,7 +838,12 @@
       "area": "Mediterrània",
       "latitude": 41.0854824,
       "longitude": 1.1553424,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "17:00",
+          "close": "18:15"
+        }
+      ],
       "building": "Mediterrània",
       "order": 2,
       "park": "PortAventura Park",
@@ -998,7 +1013,7 @@
       "building": "Waitan Port",
       "order": 2,
       "park": "PortAventura Park",
-      "closed": false,
+      "closed": true,
       "tags": [
         {
           "name": "Exterior",
@@ -1047,7 +1062,12 @@
       "area": "México",
       "latitude": 41.089524,
       "longitude": 1.159192,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "16:15",
+          "close": "17:30"
+        }
+      ],
       "building": "Pirámide Maya",
       "order": 1,
       "park": "PortAventura Park",
@@ -1100,7 +1120,12 @@
       "area": "Far West",
       "latitude": 41.08837210381266,
       "longitude": 1.156069040767311,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "12:00",
+          "close": "13:40"
+        }
+      ],
       "building": "Penitence Jail",
       "order": 1,
       "park": "PortAventura Park",
@@ -1153,7 +1178,12 @@
       "area": "Mediterrània",
       "latitude": 41.08584,
       "longitude": 1.154642,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "10:30",
+          "close": "12:10"
+        }
+      ],
       "order": 3,
       "park": "PortAventura Park",
       "closed": false,
