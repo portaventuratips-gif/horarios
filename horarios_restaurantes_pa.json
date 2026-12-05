@@ -1,5 +1,5 @@
 {
-    "actualizado": "2026-12-05T12:51:39+00:00",
+    "actualizado": "2026-12-05T12:59:30+00:00",
     "restaurantes": {
         "Aloha": [
             {
@@ -14570,7 +14570,12 @@
             {
                 "date": "2026-12-05",
                 "open": true,
-                "schedules": null,
+                "schedules": [
+                    {
+                        "openingHour": "14:00",
+                        "closingHour": "18:30"
+                    }
+                ],
                 "sessions": null
             },
             {
