@@ -1,5 +1,5 @@
 {
-  "updated": "07/12/2026, 12:55:02",
+  "updated": "07/12/2026, 13:00:04",
   "restaurants": [
     {
       "name": "Aloha",
@@ -505,6 +505,10 @@
         {
           "open": "10:30",
           "close": "12:00"
+        },
+        {
+          "open": "17:00",
+          "close": "19:45"
         }
       ],
       "park": "PortAventura Park",
@@ -526,9 +530,14 @@
       "area": "México",
       "latitude": 41.089823,
       "longitude": 1.15774,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "14:00",
+          "close": "18:30"
+        }
+      ],
       "park": "PortAventura Park",
-      "closed": true
+      "closed": false
     },
     {
       "name": "La Cocina de Epi",
@@ -633,12 +642,8 @@
       "longitude": 1.1554474986796848,
       "schedule": [
         {
-          "open": "12:00",
-          "close": "15:00"
-        },
-        {
-          "open": "17:00",
-          "close": "19:00"
+          "open": "12:30",
+          "close": "16:30"
         }
       ],
       "park": "PortAventura Park",
