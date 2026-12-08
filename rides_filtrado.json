@@ -1,5 +1,5 @@
 {
-  "updated": "08/12/2026, 16:03:58",
+  "updated": "08/12/2026, 16:05:58",
   "rides": [
     {
       "name": "Angkor",
@@ -104,14 +104,14 @@
       "latitude": 41.086256,
       "longitude": 1.158564,
       "closed": true,
-      "pending": false,
+      "pending": true,
       "schedule": [
         {
           "open": "10:30",
           "close": "18:00"
         }
       ],
-      "status": "M",
+      "status": "T",
       "express": false,
       "order": 2
     },
@@ -1365,7 +1365,7 @@
     {
       "name": "Tomahawk",
       "logo": "https://raw.githubusercontent.com/portaventuratips-gif/horarios/main/logos/tomahawk.jpg",
-      "queue": 10,
+      "queue": 25,
       "park": "PortAventura Park",
       "area": "Far West",
       "latitude": 41.08998821041622,
