@@ -1,5 +1,5 @@
 {
-  "updated": "15/12/2026, 17:17:58",
+  "updated": "15/12/2026, 17:18:58",
   "rides": [
     {
       "name": "Angkor",
@@ -852,20 +852,20 @@
     {
       "name": "Makamanu Summit",
       "logo": "https://raw.githubusercontent.com/portaventuratips-gif/horarios/main/logos/makamanu-summit.jpg",
-      "queue": null,
+      "queue": 5,
       "park": "PortAventura Park",
       "area": "Polynesia",
       "latitude": 41.08664785320012,
       "longitude": 1.1574472859501839,
-      "closed": true,
-      "pending": true,
+      "closed": false,
+      "pending": false,
       "schedule": [
         {
           "open": "11:00",
           "close": "17:00"
         }
       ],
-      "status": "T",
+      "status": "ok",
       "express": false,
       "order": 7
     },
@@ -1147,14 +1147,14 @@
       "latitude": 41.08662708954181,
       "longitude": 1.1604717878880821,
       "closed": true,
-      "pending": true,
+      "pending": false,
       "schedule": [
         {
           "open": "10:30",
           "close": "18:00"
         }
       ],
-      "status": "T",
+      "status": "M",
       "express": true,
       "order": 0
     },
