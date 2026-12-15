@@ -1,5 +1,5 @@
 {
-  "updated": "15/12/2026, 10:17:58",
+  "updated": "15/12/2026, 10:18:58",
   "rides": [
     {
       "name": "Angkor",
@@ -1337,7 +1337,12 @@
       "longitude": 1.1601601272505846,
       "closed": true,
       "pending": true,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "11:30",
+          "close": "18:00"
+        }
+      ],
       "status": "T",
       "express": false,
       "order": 8
