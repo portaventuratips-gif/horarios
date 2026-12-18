@@ -1,5 +1,5 @@
 {
-  "updated": "18/12/2026, 10:55:58",
+  "updated": "18/12/2026, 10:56:58",
   "rides": [
     {
       "name": "Angkor",
@@ -1132,20 +1132,20 @@
     {
       "name": "Shambhala",
       "logo": "https://raw.githubusercontent.com/portaventuratips-gif/horarios/main/logos/shambhala.jpg",
-      "queue": null,
+      "queue": 0,
       "park": "PortAventura Park",
       "area": "China",
       "latitude": 41.088238,
       "longitude": 1.161896,
-      "closed": true,
-      "pending": true,
+      "closed": false,
+      "pending": false,
       "schedule": [
         {
           "open": "10:30",
           "close": "18:00"
         }
       ],
-      "status": "T",
+      "status": "ok",
       "express": true,
       "order": 0
     },
@@ -1227,14 +1227,14 @@
       "latitude": 41.0868605815225,
       "longitude": 1.1589901182410678,
       "closed": true,
-      "pending": true,
+      "pending": false,
       "schedule": [
         {
           "open": "11:00",
           "close": "18:00"
         }
       ],
-      "status": "T",
+      "status": "C",
       "express": false,
       "order": 1
     },
