@@ -1,5 +1,5 @@
 {
-  "updated": "18/12/2026, 20:25:57",
+  "updated": "18/12/2026, 20:26:58",
   "rides": [
     {
       "name": "Angkor",
@@ -148,12 +148,12 @@
     {
       "name": "Champions Race",
       "logo": "https://raw.githubusercontent.com/portaventuratips-gif/horarios/main/logos/champions-race.jpg",
-      "queue": null,
+      "queue": 0,
       "park": "Ferrari Land",
       "area": "Ferrari Land",
       "latitude": 41.08431183553438,
       "longitude": 1.1513045654358178,
-      "closed": true,
+      "closed": false,
       "pending": false,
       "schedule": [
         {
@@ -161,7 +161,7 @@
           "close": "22:00"
         }
       ],
-      "status": "M",
+      "status": "ok",
       "express": false,
       "order": 12
     },
