@@ -1,5 +1,5 @@
 {
-  "updated": "18/12/2026, 17:42:58",
+  "updated": "18/12/2026, 17:43:58",
   "rides": [
     {
       "name": "Angkor",
@@ -1227,14 +1227,14 @@
       "latitude": 41.0868605815225,
       "longitude": 1.1589901182410678,
       "closed": true,
-      "pending": false,
+      "pending": true,
       "schedule": [
         {
           "open": "11:00",
           "close": "18:00"
         }
       ],
-      "status": "C",
+      "status": "T",
       "express": false,
       "order": 1
     },
@@ -1360,7 +1360,7 @@
     {
       "name": "Uncharted",
       "logo": "https://raw.githubusercontent.com/portaventuratips-gif/horarios/main/logos/uncharted.jpg",
-      "queue": 10,
+      "queue": 20,
       "park": "PortAventura Park",
       "area": "Far West",
       "latitude": 41.08980353642131,
