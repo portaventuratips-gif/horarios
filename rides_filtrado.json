@@ -1,5 +1,5 @@
 {
-  "updated": "19/12/2026, 20:19:58",
+  "updated": "19/12/2026, 20:20:58",
   "rides": [
     {
       "name": "Angkor",
@@ -632,12 +632,12 @@
     {
       "name": "Junior Red Force",
       "logo": "https://raw.githubusercontent.com/portaventuratips-gif/horarios/main/logos/junior-red-force.jpg",
-      "queue": null,
+      "queue": 0,
       "park": "Ferrari Land",
       "area": "Ferrari Land",
       "latitude": 41.084436,
       "longitude": 1.150407,
-      "closed": true,
+      "closed": false,
       "pending": false,
       "schedule": [
         {
@@ -645,7 +645,7 @@
           "close": "22:00"
         }
       ],
-      "status": "C",
+      "status": "ok",
       "express": false,
       "order": 5
     },
