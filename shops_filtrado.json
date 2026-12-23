@@ -1,5 +1,5 @@
 {
-  "updated": "23/12/2026, 14:45:19",
+  "updated": "23/12/2026, 14:50:19",
   "shops": [
     {
       "name": "Cal Caramel",
@@ -490,9 +490,14 @@
       "area": "China",
       "latitude": 41.088086,
       "longitude": 1.161916,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "13:45",
+          "close": "18:00"
+        }
+      ],
       "park": "PortAventura Park",
-      "closed": true
+      "closed": false
     },
     {
       "name": "Uncharted Depot",
