@@ -1,5 +1,5 @@
 {
-  "updated": "23/12/2026, 11:25:18",
+  "updated": "23/12/2026, 11:30:19",
   "shops": [
     {
       "name": "Cal Caramel",
@@ -77,9 +77,14 @@
       "area": "Far West",
       "latitude": 41.08845,
       "longitude": 1.15616,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "11:00",
+          "close": "18:00"
+        }
+      ],
       "park": "PortAventura Park",
-      "closed": true
+      "closed": false
     },
     {
       "name": "Fotografia El Diablo Tren de la Mina",
@@ -485,14 +490,9 @@
       "area": "China",
       "latitude": 41.088086,
       "longitude": 1.161916,
-      "schedule": [
-        {
-          "open": "10:30",
-          "close": "18:00"
-        }
-      ],
+      "schedule": [],
       "park": "PortAventura Park",
-      "closed": false
+      "closed": true
     },
     {
       "name": "Uncharted Depot",
