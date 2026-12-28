@@ -1,5 +1,5 @@
 {
-    "actualizado": "2026-12-28T23:39:45+00:00",
+    "actualizado": "2026-12-28T23:47:07+00:00",
     "tiendas": {
         "Cal Caramel": [
             {
@@ -3504,6 +3504,11 @@
             {
                 "date": "2026-12-28",
                 "open": true,
+                "schedules": []
+            },
+            {
+                "date": "2026-12-29",
+                "open": true,
                 "schedules": [
                     {
                         "openingHour": "11:00",
@@ -3512,14 +3517,14 @@
                 ]
             },
             {
-                "date": "2026-12-29",
-                "open": true,
-                "schedules": []
-            },
-            {
                 "date": "2026-12-30",
                 "open": true,
-                "schedules": []
+                "schedules": [
+                    {
+                        "openingHour": "11:00",
+                        "closingHour": "19:00"
+                    }
+                ]
             },
             {
                 "date": "2026-12-31",
