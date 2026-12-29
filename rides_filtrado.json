@@ -1,5 +1,5 @@
 {
-  "updated": "29/12/2026, 11:40:58",
+  "updated": "29/12/2026, 11:41:58",
   "rides": [
     {
       "name": "Angkor",
@@ -682,9 +682,14 @@
       "area": "SésamoAventura",
       "latitude": 41.08688622179111,
       "longitude": 1.1601477112138658,
-      "closed": true,
+      "closed": false,
       "pending": false,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "11:30",
+          "close": "19:00"
+        }
+      ],
       "status": "ok",
       "express": false,
       "order": 7
