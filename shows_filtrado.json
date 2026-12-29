@@ -1,5 +1,5 @@
 {
-  "updated": "29/12/2026, 11:05:52",
+  "updated": "29/12/2026, 11:10:53",
   "shows": [
     {
       "name": "Christmas Lights",
@@ -432,6 +432,53 @@
       ],
       "logo": "https://raw.githubusercontent.com/portaventuratips-gif/horarios/main/logos/el-tio-de-nadal.jpg",
       "teaserUrl": "https://github.com/portaventuratips-gif/horarios/blob/main/logos/el-tio-de-nadal-teaser.gif"
+    },
+    {
+      "name": "La Cabalgata de los Reyes Magos",
+      "area": "Mediterrània",
+      "latitude": 41.08540069395272,
+      "longitude": 1.15526322982713,
+      "schedule": [],
+      "building": "Mediterrània",
+      "order": 0,
+      "park": "PortAventura Park",
+      "closed": false,
+      "tags": [
+        {
+          "name": "Gran formato",
+          "slug": "large-format",
+          "icon": null,
+          "filters": [
+            {
+              "id": 49,
+              "attributes": {
+                "customSlug": "type-of-show"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Acceso para silla de ruedas",
+          "slug": "wheelchair-access",
+          "icon": null,
+          "filters": [
+            {
+              "id": 61,
+              "attributes": {
+                "customSlug": "accessibility"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Exterior",
+          "slug": "outdoors",
+          "icon": null,
+          "filters": []
+        }
+      ],
+      "logo": "https://raw.githubusercontent.com/portaventuratips-gif/horarios/main/logos/la-cabalgata-de-los-reyes-magos.jpg",
+      "teaserUrl": "https://github.com/portaventuratips-gif/horarios/blob/main/logos/la-cabalgata-de-los-reyes-magos-teaser.gif"
     },
     {
       "name": "La Gran Rifa de Navidad",
