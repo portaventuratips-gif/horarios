@@ -1,5 +1,5 @@
 {
-  "updated": "29/12/2026, 12:53:57",
+  "updated": "29/12/2026, 12:55:58",
   "rides": [
     {
       "name": "Angkor",
@@ -657,7 +657,7 @@
     {
       "name": "Kiddie Balloons",
       "logo": "https://raw.githubusercontent.com/portaventuratips-gif/horarios/main/logos/kiddie-balloons.jpg",
-      "queue": 10,
+      "queue": 20,
       "park": "PortAventura Park",
       "area": "China",
       "latitude": 41.08775,
@@ -1252,14 +1252,14 @@
       "latitude": 41.08662708954181,
       "longitude": 1.1604717878880821,
       "closed": true,
-      "pending": false,
+      "pending": true,
       "schedule": [
         {
           "open": "10:30",
           "close": "19:00"
         }
       ],
-      "status": "M",
+      "status": "T",
       "express": true,
       "order": 0
     },
