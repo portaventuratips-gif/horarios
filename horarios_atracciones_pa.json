@@ -1,5 +1,5 @@
 {
-    "actualizado": "2026-12-30T16:58:32+00:00",
+    "actualizado": "2026-12-30T17:07:28+00:00",
     "atracciones": {
         "Angkor": [
             {
@@ -339,12 +339,22 @@
             {
                 "date": "2026-12-30",
                 "open": true,
-                "schedules": null
+                "schedules": [
+                    {
+                        "openingHour": "11:00",
+                        "closingHour": "19:00"
+                    }
+                ]
             },
             {
                 "date": "2026-12-31",
                 "open": true,
-                "schedules": null
+                "schedules": [
+                    {
+                        "openingHour": "11:00",
+                        "closingHour": "18:00"
+                    }
+                ]
             },
             {
                 "date": "2027-01-01",
@@ -3384,12 +3394,22 @@
             {
                 "date": "2026-12-30",
                 "open": true,
-                "schedules": null
+                "schedules": [
+                    {
+                        "openingHour": "11:30",
+                        "closingHour": "19:00"
+                    }
+                ]
             },
             {
                 "date": "2026-12-31",
                 "open": true,
-                "schedules": null
+                "schedules": [
+                    {
+                        "openingHour": "11:30",
+                        "closingHour": "18:00"
+                    }
+                ]
             },
             {
                 "date": "2027-01-01",
