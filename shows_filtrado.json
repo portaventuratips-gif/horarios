@@ -1,12 +1,17 @@
 {
-  "updated": "30/12/2026, 04:05:52",
+  "updated": "30/12/2026, 04:20:52",
   "shows": [
     {
       "name": "Christmas Lights",
       "area": "Far West",
       "latitude": 41.089563,
       "longitude": 1.155871,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "17:15",
+          "close": null
+        }
+      ],
       "order": 4,
       "park": "PortAventura Park",
       "closed": false,
@@ -52,7 +57,20 @@
       "area": "China",
       "latitude": 41.087871183901065,
       "longitude": 1.158321902946291,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "12:30",
+          "close": null
+        },
+        {
+          "open": "15:00",
+          "close": null
+        },
+        {
+          "open": "17:00",
+          "close": null
+        }
+      ],
       "building": "Temple Màgic",
       "order": 1,
       "park": "PortAventura Park",
@@ -99,7 +117,12 @@
       "area": "Mediterrània",
       "latitude": 41.08540069395268,
       "longitude": 1.1552632298271501,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "18:45",
+          "close": null
+        }
+      ],
       "building": "Mediterrània",
       "order": 1,
       "park": "PortAventura Park",
@@ -150,7 +173,7 @@
       "building": "Gran Teatro Imperial",
       "order": 0,
       "park": "PortAventura Park",
-      "closed": false,
+      "closed": true,
       "tags": [
         {
           "name": "Acceso para silla de ruedas",
@@ -206,7 +229,12 @@
       "area": "SésamoAventura",
       "latitude": 41.086946740759274,
       "longitude": 1.1597166130079328,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "15:00",
+          "close": null
+        }
+      ],
       "building": "Teatro SésamoAventura",
       "order": 0,
       "park": "PortAventura Park",
@@ -272,7 +300,12 @@
       "area": "México",
       "latitude": 41.09026210517591,
       "longitude": 1.1586094959977227,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "11:00",
+          "close": "18:30"
+        }
+      ],
       "building": "Bosque Encantado",
       "order": 1,
       "park": "PortAventura Park",
@@ -363,7 +396,16 @@
       "area": "Mediterrània",
       "latitude": 41.08599,
       "longitude": 1.154664,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "11:00",
+          "close": null
+        },
+        {
+          "open": "12:00",
+          "close": null
+        }
+      ],
       "order": 4,
       "park": "PortAventura Park",
       "closed": false,
@@ -460,7 +502,7 @@
       "building": "Long Branch Saloon",
       "order": 2,
       "park": "PortAventura Park",
-      "closed": false,
+      "closed": true,
       "tags": [
         {
           "name": "Interior",
@@ -516,7 +558,12 @@
       "area": "Mediterrània",
       "latitude": 41.08570017564268,
       "longitude": 1.1547316153856853,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "19:00",
+          "close": null
+        }
+      ],
       "building": "Mediterrània",
       "order": 0,
       "park": "PortAventura Park",
@@ -563,7 +610,24 @@
       "area": "México",
       "latitude": 41.090261,
       "longitude": 1.159316,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "12:00",
+          "close": null
+        },
+        {
+          "open": "13:30",
+          "close": null
+        },
+        {
+          "open": "14:30",
+          "close": null
+        },
+        {
+          "open": "16:00",
+          "close": null
+        }
+      ],
       "order": 4,
       "park": "PortAventura Park",
       "closed": false,
@@ -622,7 +686,20 @@
       "area": "México",
       "latitude": 41.09074127970332,
       "longitude": 1.1591375303075886,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "13:00",
+          "close": null
+        },
+        {
+          "open": "14:00",
+          "close": null
+        },
+        {
+          "open": "15:00",
+          "close": null
+        }
+      ],
       "building": "La Cantina",
       "order": 0,
       "park": "PortAventura Park",
@@ -685,7 +762,7 @@
       "schedule": [],
       "order": 3,
       "park": "PortAventura Park",
-      "closed": false,
+      "closed": true,
       "tags": [
         {
           "name": "Animaciones de calle",
@@ -887,7 +964,16 @@
       "area": "México",
       "latitude": 41.090016,
       "longitude": 1.157879,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "16:30",
+          "close": null
+        },
+        {
+          "open": "17:30",
+          "close": null
+        }
+      ],
       "building": "La Hacienda",
       "order": 3,
       "park": "PortAventura Park",
@@ -950,7 +1036,7 @@
       "schedule": [],
       "order": 3,
       "park": "PortAventura Park",
-      "closed": false,
+      "closed": true,
       "tags": [
         {
           "name": "Animaciones de calle",
@@ -1211,7 +1297,20 @@
       "area": "SésamoAventura",
       "latitude": 41.08684218768069,
       "longitude": 1.1595905877986699,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "13:00",
+          "close": null
+        },
+        {
+          "open": "14:00",
+          "close": null
+        },
+        {
+          "open": "16:30",
+          "close": null
+        }
+      ],
       "building": "Teatro SésamoAventura",
       "order": 1,
       "park": "PortAventura Park",
