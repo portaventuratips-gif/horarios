@@ -1,5 +1,5 @@
 {
-    "actualizado": "30/12/2026, 02:35:01",
+    "actualizado": "30/12/2026, 02:35:53",
     "precios_prime_zone_seat": {
         "West Blood Frenzy": {},
         "Bubble Magic Christmas": {
@@ -19,6 +19,26 @@
                 {
                     "hour": "17:00",
                     "available": 14,
+                    "price": "3,99€",
+                    "tipoPrime": "Prime Seat"
+                }
+            ],
+            "2026-12-31": [
+                {
+                    "hour": "12:30",
+                    "available": 30,
+                    "price": "3,99€",
+                    "tipoPrime": "Prime Seat"
+                },
+                {
+                    "hour": "15:00",
+                    "available": 30,
+                    "price": "3,99€",
+                    "tipoPrime": "Prime Seat"
+                },
+                {
+                    "hour": "17:00",
+                    "available": 30,
                     "price": "3,99€",
                     "tipoPrime": "Prime Seat"
                 }
@@ -111,6 +131,26 @@
             ]
         },
         "Circo de Navidad": {
+            "2026-12-31": [
+                {
+                    "hour": "12:30",
+                    "available": 49,
+                    "price": "4,99€",
+                    "tipoPrime": "Prime Seat"
+                },
+                {
+                    "hour": "14:30",
+                    "available": 50,
+                    "price": "4,99€",
+                    "tipoPrime": "Prime Seat"
+                },
+                {
+                    "hour": "16:30",
+                    "available": 41,
+                    "price": "4,99€",
+                    "tipoPrime": "Prime Seat"
+                }
+            ],
             "2027-01-01": [
                 {
                     "hour": "13:30",
@@ -211,6 +251,14 @@
                 {
                     "hour": "18:45",
                     "available": 50,
+                    "price": "9,95€",
+                    "tipoPrime": "Prime Zone"
+                }
+            ],
+            "2026-12-31": [
+                {
+                    "hour": "17:45",
+                    "available": 80,
                     "price": "9,95€",
                     "tipoPrime": "Prime Zone"
                 }
