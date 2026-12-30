@@ -1,5 +1,5 @@
 {
-  "updated": "30/12/2026, 11:05:52",
+  "updated": "30/12/2026, 11:10:52",
   "shows": [
     {
       "name": "Christmas Lights",
@@ -805,7 +805,12 @@
       "area": "Far West",
       "latitude": 41.089794,
       "longitude": 1.156326,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "15:00",
+          "close": "16:45"
+        }
+      ],
       "building": "Penitence School",
       "order": 0,
       "park": "PortAventura Park",
@@ -858,7 +863,12 @@
       "area": "SésamoAventura",
       "latitude": 41.086411,
       "longitude": 1.159614,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "17:00",
+          "close": "18:15"
+        }
+      ],
       "building": "ChikiTienda",
       "order": 2,
       "park": "PortAventura Park",
@@ -1086,7 +1096,12 @@
       "area": "China",
       "latitude": 41.08758882394408,
       "longitude": 1.1580720823374089,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "13:00",
+          "close": "14:15"
+        }
+      ],
       "building": "Waitan Port",
       "order": 2,
       "park": "PortAventura Park",
@@ -1192,7 +1207,12 @@
       "area": "Far West",
       "latitude": 41.08837210381266,
       "longitude": 1.156069040767311,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "12:15",
+          "close": "13:45"
+        }
+      ],
       "building": "Penitence Jail",
       "order": 1,
       "park": "PortAventura Park",
@@ -1245,7 +1265,12 @@
       "area": "Mediterrània",
       "latitude": 41.08584,
       "longitude": 1.154642,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "10:30",
+          "close": "12:15"
+        }
+      ],
       "order": 3,
       "park": "PortAventura Park",
       "closed": false,
