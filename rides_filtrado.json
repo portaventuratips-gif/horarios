@@ -1,5 +1,5 @@
 {
-  "updated": "31/12/2026, 17:37:58",
+  "updated": "31/12/2026, 17:38:57",
   "rides": [
     {
       "name": "Angkor",
@@ -1108,14 +1108,14 @@
       "latitude": 41.084182,
       "longitude": 1.151753,
       "closed": true,
-      "pending": true,
+      "pending": false,
       "schedule": [
         {
           "open": "13:00",
           "close": "19:00"
         }
       ],
-      "status": "T",
+      "status": "M",
       "express": true,
       "order": 10
     },
@@ -1246,7 +1246,7 @@
     {
       "name": "Street Mission",
       "logo": "https://raw.githubusercontent.com/portaventuratips-gif/horarios/main/logos/street-mission.jpg",
-      "queue": 40,
+      "queue": 20,
       "park": "PortAventura Park",
       "area": "SésamoAventura",
       "latitude": 41.08662708954181,
