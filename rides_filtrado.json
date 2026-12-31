@@ -1,5 +1,5 @@
 {
-  "updated": "31/12/2026, 14:53:59",
+  "updated": "31/12/2026, 14:54:59",
   "rides": [
     {
       "name": "Angkor",
@@ -1500,9 +1500,14 @@
       "area": "México",
       "latitude": 41.08993893324237,
       "longitude": 1.1596622092734554,
-      "closed": true,
+      "closed": false,
       "pending": false,
-      "schedule": [],
+      "schedule": [
+        {
+          "open": "14:30",
+          "close": "19:00"
+        }
+      ],
       "status": "ok",
       "express": false,
       "order": 5
