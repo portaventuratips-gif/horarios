@@ -1,5 +1,5 @@
 {
-    "actualizado": "2026-12-31T19:18:42+00:00",
+    "actualizado": "2026-12-31T19:29:19+00:00",
     "atracciones": {
         "Angkor": [
             {
@@ -8565,7 +8565,12 @@
             {
                 "date": "2026-12-31",
                 "open": true,
-                "schedules": null
+                "schedules": [
+                    {
+                        "openingHour": "14:30",
+                        "closingHour": "19:00"
+                    }
+                ]
             },
             {
                 "date": "2027-01-01",
