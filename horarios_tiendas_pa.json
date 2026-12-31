@@ -1,5 +1,5 @@
 {
-    "actualizado": "2026-12-31T17:57:15+00:00",
+    "actualizado": "2026-12-31T18:04:20+00:00",
     "tiendas": {
         "Cal Caramel": [
             {
@@ -561,7 +561,12 @@
             {
                 "date": "2026-12-31",
                 "open": true,
-                "schedules": []
+                "schedules": [
+                    {
+                        "openingHour": "12:30",
+                        "closingHour": "18:00"
+                    }
+                ]
             },
             {
                 "date": "2027-01-01",
