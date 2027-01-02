@@ -1,5 +1,5 @@
 {
-    "actualizado": "2027-01-02T00:15:50+00:00",
+    "actualizado": "2027-01-02T00:26:08+00:00",
     "hoteles": {
         "Hotel Port Aventura": [
             {
@@ -14235,6 +14235,12 @@
         ],
         "Ponient Vila Centric": [
             {
+                "date": "2027-01-01",
+                "available": true,
+                "price": 127.77,
+                "minNights": 1
+            },
+            {
                 "date": "2027-01-02",
                 "available": true,
                 "price": 127.77,
@@ -18978,6 +18984,12 @@
             }
         ],
         "Ponient Dorada Palace": [
+            {
+                "date": "2027-01-01",
+                "available": false,
+                "price": 0,
+                "minNights": 0
+            },
             {
                 "date": "2027-01-02",
                 "available": false,
